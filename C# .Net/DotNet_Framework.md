@@ -117,5 +117,6 @@ See also: [CSharp.md](CSharp.md), [ASP.NET_and_MVC.md](ASP.NET_and_MVC.md), [WCF
 
 ### Q: Entity Framework: Database First approach
 - An ORM. **Database First** generates the model classes and `DbContext` (an EDMX model) from an existing database.
+- Advantage over SQL strings: LINQ queries are checked by the compiler, so a misspelt column is a compile-time error.
 - Alternatives: **Code First** (classes → database through migrations) and **Model First**.
 - https://www.c-sharpcorner.com/UploadFile/26b237/database-first-approach-in-entity-framework347/

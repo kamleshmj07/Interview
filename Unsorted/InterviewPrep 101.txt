@@ -12,11 +12,6 @@ DS :
 	Doubly linked list.
 	Write a program to check palindrome
 	Write a program that returns the index of an array in which the sum of numbers before that index and sum of numbers after that index are equal.
-DB :
-	Transactions
-	Delete of duplicates
-	Indexing
-	Performance
 Project
 Thread programs
 
@@ -25,28 +20,13 @@ Process thread difference, which is better.
 Countdownlatches, Cyclic Barrier
 wait, notify and notifyall
 threading, exceptions, collections
-Sql query to find out second highest salary of employee  
-SQL Server and the questions put forward were right from the basics, normalizaiton and T-SQL programming.
 new String() - how max size of string we can pass using String constructor.
 -What are the design patterns used in JSF?
 -Many to Many relationship in hibernate.
--How to read a DB table which is very large number of records and insert into other same table?
 -ConcurrentModificationException? How to avoid it.
 -Thread sequencing
 Print your name with recursive function
-SQL joins  
 2. One simple map problem. (Finding unique key value pairs)
 
-SQL and .Net
-	What is the difference between Nvarchar and varchar?
-	How to delete duplicate rows form a table?
-	Can we update a view?
-	Commit and Rollback
-	Update query
-	What is view?
-	What is index?
-	What are joins? 
-	Normalization
-	
 Write c program one pattern
 276 C#
