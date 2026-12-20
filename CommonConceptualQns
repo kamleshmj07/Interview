@@ -2,10 +2,6 @@
 What is data engineering?
   - Development, implementation and maintainence of processes and systems to consume the raw data and provide high quality consistent information for downstream use cases.
 
-Architecture v/s Framework
-  - Framework is a pre-built set of code libraries that developers can use to build applications more efficiently.
-  - Architecture consists of the guiding principles behind a given application. It is not strongly tied to a particular framework or library. It may define different components and their boundaries of functionality. 
-
 What is FastAPI?
   - 
 
@@ -38,8 +34,6 @@ What is synchronous and asynchronous operations?
 
 What is time space complexity?
 
-What is runtime polymorphism and compiletime polymorphism?
-
 Programming approaches - topdown, recursive, etc? What are other approaches?
 
 What is SSO?
@@ -64,20 +58,6 @@ What are the different products/features of AWS used or you know?
 
 
 
-
-
------------------------------------------------------ Object-Oriented Programming (OOP):
-What are the four principles of OOP? Can you explain each one?
-Describe the difference between encapsulation and abstraction.
-Explain the concept of inheritance and provide an example of its use in programming.
-What is polymorphism, and how is it implemented in programming languages?
-
-
------------------------------------------------------ Software Design:
-What is the SOLID principle in software design? Can you explain each of its components?
-Describe the difference between procedural programming and object-oriented programming.
-Explain the concept of design patterns and provide examples of commonly used design patterns.
-What is the MVC (Model-View-Controller) architecture, and how does it facilitate software development?
 
 
 ----------------------------------------------------- Databases:
