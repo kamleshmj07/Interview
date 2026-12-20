@@ -1,3 +1,0 @@
-write an algorithm to reverse an array and then write another to find a missing number in a series of numbers.
-
-Write pseudo code to play the game fizz-buzz
