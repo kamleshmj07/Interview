@@ -2,9 +2,6 @@
 What is data engineering?
   - Development, implementation and maintainence of processes and systems to consume the raw data and provide high quality consistent information for downstream use cases.
 
-What is FastAPI?
-  - 
-
 What is microservices architecture?
   - We group the various services logically based on simple routing mechanism and then host them separately for the application to consume the services.
 
