@@ -1,5 +1,7 @@
 # Concurrency & Multithreading
 
+*Multithreading was listed as a topic at: Visible Alpha*
+
 See also: [GIL, threads vs processes vs asyncio in Python](../Python/Core_Python_and_OOPs.md#12-files-exceptions-and-concurrency), [C# concurrent collections](../C%23%20.Net/CSharp.md#11-more-collections--linq), [WCF concurrency](../C%23%20.Net/WCF.md#7-more-wcf-questions), [database deadlocks](../SQL/SQL_Theory_and_Practical.md#12-deadlocks-and-prevention).
 
 ---

@@ -165,7 +165,7 @@ Both are "has-a" relationships:
 | No special keyword | `virtual` + `override` in C# |
 
 ### Q: Abstract class vs interface — when to use which?
-*Asked at: Visible Alpha, Versor*
+*Asked at: Visible Alpha, Versor; abstract class asked at: Rave Technologies*
 
 | Abstract class | Interface |
 |---|---|
