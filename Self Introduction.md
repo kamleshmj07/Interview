@@ -64,7 +64,7 @@ Outside of work, I enjoy investing and exploring new destinations.
 8.  ETL Framework: Trade Extracts Export:
     
     -   Designed adapters to fetch trade data from custodians and integrated data from multiple sources for downstream reconciliation.
-9.  Venue View 360:
+9.  Venue View 360 ([details](Projects/3i_Projects.md)):
     
     -   Built and maintained a loyalty rewards management application using C#, SQL, and  [ASP.net](http://asp.net/).
 
