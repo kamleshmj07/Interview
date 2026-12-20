@@ -6,7 +6,7 @@
 <h2 id="microsoft-fabric-delta-lake">Microsoft Fabric Delta Lake</h2>
 <p>Tables in a Microsoft Fabric lakehouse are based on the Linux foundation <em>Delta Lake</em> table format, commonly used in Apache Spark.<br>
 Delta Lake is an open-source storage layer for Spark that enables relational database capabilities for batch and streaming data. By using Delta Lake, you can implement a lakehouse architecture to support SQL-based data manipulation semantics in Spark with support for transactions and schema enforcement. The result is an analytical data store that offers many of the advantages of a relational database system with the flexibility of data file storage in a data lake.</p>
-<p>Delta tables are schema abstractions over data files that are stored in Delta format. For each table, the lakehouse stores a folder containing <em>Parquet</em> data files and a <strong>_delta_Log</strong> folder in which transaction details are logged in JSON format.</p>
+<p>Delta tables are schema abstractions over data files that are stored in Delta format. For each table, the lakehouse stores a folder containing <em>Parquet</em> data files and a <strong>_delta_log</strong> folder in which transaction details are logged in JSON format.</p>
 <p><img src="https://learn.microsoft.com/en-in/training/wwl/work-delta-lake-tables-fabric/media/delta-files.png" alt="Screenshot of the files view of the parquet files in the salesorders table viewed through Lakehouse explorer."></p>
 <p>The benefits of using Delta tables include:</p>
 <ul>
@@ -86,4 +86,20 @@ df.write.format("delta").save(delta_path)
 <p>For appending</p>
 <p><code>new_rows_df.write.format("delta").mode("append").save(delta_path)</code></p>
 <h3 id="optimize-delta-tables">Optimize delta tables</h3>
+<p>Every update writes new Parquet files, so over time a table collects many small files, which slows down queries. The main tools are:</p>
+<ul>
+<li><strong>OPTIMIZE</strong>: combines small files into fewer, larger ones (bin-compaction).</li>
+<li><strong>V-Order</strong>: a Fabric write-time optimization that sorts and compresses Parquet files for faster reads, especially for Power BI. Writes take a little longer.</li>
+<li><strong>Z-Order</strong>: stores rows with similar values together, so queries that filter on those columns skip more files.</li>
+<li><strong>VACUUM</strong>: deletes old files that the table no longer uses and that are older than the retention period (7 days by default). You cannot time travel to versions whose files are gone.</li>
+<li><strong>Partitioning</strong>: splits files into folders by a column with few distinct values, such as year. Avoid it on small tables.</li>
+</ul>
+<pre><code>%%sql
+
+OPTIMIZE salesorders ZORDER BY (CustomerName);
+VACUUM salesorders RETAIN 168 HOURS;
+DESCRIBE HISTORY salesorders;
+SELECT * FROM salesorders VERSION AS OF 0;
+</code></pre>
+<p>Learn More: <a href="https://learn.microsoft.com/en-us/fabric/data-engineering/delta-optimization-and-v-order">Delta Lake table optimization and V-Order</a></p>
 
