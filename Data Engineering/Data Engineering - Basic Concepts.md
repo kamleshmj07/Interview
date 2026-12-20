@@ -2,6 +2,16 @@
 
 How to use this: each concept has what it is, a concrete example of why it matters, the trade-offs/comparisons that interviewers actually probe, a text diagram where one helps, and a tight "interview-ready answer" you could say almost verbatim if asked cold. These are the concepts that show up underneath almost every data engineering interview, regardless of which specific stack (Fabric, Databricks, Snowflake, plain AWS) the role uses.
 
+**Related notes:** [Intermediate & Advanced Concepts](Data%20Engineering%20-%20Intermediate%20&%20Advanced%20Concepts.md) · [SQL guide](../SQL/SQL_Theory_and_Practical.md) · [Microsoft Fabric: Lakehouse](../DP700%20Notes/Concept_101_Lakehouse.md) · [Delta Lake](../DP700%20Notes/Concept_101_Deltalake.md) · [DP-700 exercises](../DP700%20Notes/DP700_Exercises.md)
+
+## What is Data Engineering?
+
+**What it is:** The development, implementation and maintenance of processes and systems that take in raw data and provide high-quality, consistent information for downstream use cases such as BI, machine learning and applications.
+
+**Typical flow:** sources → ingestion → storage → transformation → serving, with orchestration, data quality, security and monitoring across all of it.
+
+**Interview-ready answer:** "Data engineering is building and running the systems that turn raw data into reliable, well-modelled data that analysts, data scientists and applications can use. Analysts and scientists answer questions with the data; data engineers make sure it is there on time, correct, secure and affordable to query."
+
 ## Table of Contents
 
 **A. Database & Storage Fundamentals**
@@ -441,6 +451,8 @@ Hopping  (5-min, 1-min hop):  [0-5][1-6][2-7][3-8]...        -- overlapping
 ---
 
 # H. SQL Fundamentals Worth Re-Sharpening
+
+More theory, worked queries and practice problems: [SQL guide](../SQL/SQL_Theory_and_Practical.md), [SQL practice problems](../SQL/SQL_Practice_Problems.md).
 
 ## 28. Joins
 

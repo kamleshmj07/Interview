@@ -64,7 +64,7 @@ Outside of work, I enjoy investing and exploring new destinations.
 8.  ETL Framework: Trade Extracts Export:
     
     -   Designed adapters to fetch trade data from custodians and integrated data from multiple sources for downstream reconciliation.
-9.  Venue View 360:
+9.  Venue View 360 ([details](Projects/3i_Projects.md)):
     
     -   Built and maintained a loyalty rewards management application using C#, SQL, and  [ASP.net](http://asp.net/).
 
@@ -125,6 +125,46 @@ How do you communicate technical concepts and project status updates to non-tech
 -   Assess the audience based on area of expertise and technical knowledge.
 -   Translate technical jargons and use analogies.
 -   Maintain and share a brief periodic project status report based on agreed upon template.
+
+### HR and background questions asked in interviews
+
+**Tell me about yourself. What is your role, and what are your responsibilities?**
+_Asked at: Deloitte, Versor, Crimson Interactive_
+
+-   Use the short intro at the top of this page, then the roles and responsibilities, then one project that fits the job. Keep it under two minutes.
+
+**What exactly did you do in your previous projects?**
+_Asked at: Deloitte, Crimson Interactive_
+
+-   For each project: the problem, **my** part (say "I", not "we"), the technology, and the result.
+-   For architecture questions, see [Design_Patterns.md](OOP%20&%20Design/Design_Patterns.md#4-architecture-questions).
+
+**What is the most complex part you implemented, and how did you do it?**
+_Asked at: Deloitte (managerial round)_
+
+-   "On the research dashboard, users needed live position data. I compared GraphQL and WebSockets, but after studying the use case we chose a much simpler approach. It met the need, cost less and was delivered before time."
+-   Be ready to explain what the simpler approach was, and why it was enough.
+
+**What new thing have you learned in the past year?**
+_Asked at: Crimson Interactive_
+
+-   "I have been studying Microsoft Fabric: lakehouses, Delta tables and real-time alerts with Activator. It interests me because it brings the ETL and reporting work I already do onto one platform."
+
+**Where do you see yourself in 5 years?**
+_Asked at: Deloitte_
+
+-   "As a senior technical person who designs data platforms, still hands-on, and helping others in the team grow. That is why I am looking for a role with a clear growth path and deeper technical work."
+
+**What motivates you? What are you passionate about?**
+_Asked at: AQR Capital (answer in a few sentences)_
+
+-   "I like solving tough data problems: turning messy data from many sources into something people can trust and make decisions with. I also enjoy investing, so working with financial data joins both interests."
+
+**What do you know about the company?**
+_Asked at: Deloitte_
+
+-   Prepare four points for any company: what it does, its size and clients, something recent, and why you fit.
+-   Deloitte: one of the "Big Four" professional services networks, offering audit, consulting, tax and advisory services worldwide.
 
 ### Some uncommon questions
 

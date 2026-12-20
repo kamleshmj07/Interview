@@ -1,6 +1,6 @@
 # Data Engineering — Intermediate & Advanced Concepts
 
-Companion to `Data_Engineering_Basic_Concepts.md`. Tier 1 covered the vocabulary. Tier 2 covers the **internals, failure modes, and design trade-offs** that separate a senior engineer or architect from a mid-level one. References like "Tier 1 #13" point back to the basics file.
+Companion to [Basic Concepts](Data%20Engineering%20-%20Basic%20Concepts.md). Tier 1 covered the vocabulary. Tier 2 covers the **internals, failure modes, and design trade-offs** that separate a senior engineer or architect from a mid-level one. References like "Tier 1 #13" point back to the basics file.
 
 **Answer formula for every question:** *What it is → Why it matters → How I'd use it → One trade-off or failure mode.* At this level the trade-off carries most of the weight.
 
@@ -213,7 +213,7 @@ USING (
 ) AS u
 ON t.customer_id = u.merge_key AND t.is_current = true
 WHEN MATCHED AND t.address <> u.address THEN
-    UPDATE SET is_current = false, valid_to = current_date()
+    UPDATE SET is_current = false, valid_to = date_sub(current_date(), 1)
 WHEN NOT MATCHED THEN
     INSERT (customer_id, address, valid_from, valid_to, is_current)
     VALUES (u.customer_id, u.address, current_date(), NULL, true);
@@ -221,6 +221,8 @@ WHEN NOT MATCHED THEN
 The trick: a changed customer appears **twice** in the source. The copy with the real key closes the old row; the copy with a `NULL` key can't match anything, so it inserts the new version. (Surrogate key generation is omitted for brevity; in practice use an identity column or hash.)
 
 **Sharp edges:**
+- Validity ranges must not overlap. Here `valid_to` is inclusive, so the old row ends **yesterday** and the new one starts today; otherwise a sale on the change date matches both versions.
+- `<>` ignores `NULL`s, so a change to or from `NULL` is missed. Use a null-safe comparison (`IS DISTINCT FROM`, or `NOT (a <=> b)` in Spark).
 - Fact rows must join on the **surrogate key valid at event time**, which is why late-arriving data (#7) is hard.
 - Hash a **change-detection column set** (`hash_diff`) instead of comparing 30 columns one by one.
 - Type 2 on a fast-changing attribute explodes row counts; split volatile attributes into a **mini-dimension**.
